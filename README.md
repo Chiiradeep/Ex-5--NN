@@ -1,7 +1,7 @@
 <H3>NAME: Chiiradeep R</H3>
 <H3>REGISTER NO:212224240028</H3>
 <H3>EX. NO.5</H3>
-<H3>DATE:21-05-2026</H3>
+<H3>DATE:30-11-2026</H3>
 <H1 ALIGN =CENTER>Implementation of XOR  using RBF</H1>
 <H3>Aim:</H3>
 To implement a XOR gate classification using Radial Basis Function  Neural Network.
